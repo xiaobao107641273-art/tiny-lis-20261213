@@ -1,4 +1,4 @@
-from bisect import*
+from bisect import*  # patience sorting: O(n log n)
 from glob import*
 p=glob('/input/*')[0]
 a=map(int,open(p).read().split())
