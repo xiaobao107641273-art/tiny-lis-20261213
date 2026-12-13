@@ -1,4 +1,4 @@
-from bisect import*  # patience sorting piles: O(n log n) per case
+from bisect import*
 from glob import*
 p=glob('/input/*')[0]
 a=map(int,open(p).read().split())
