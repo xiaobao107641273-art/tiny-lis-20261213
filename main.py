@@ -1,9 +1,9 @@
 from bisect import*
 from glob import*
-p,=glob('/input/*')
-a=map(int,open(p).read().split())
-w=open('/output/'+p[7:-2]+'out','w')
+q,=glob('/input/*')
+a=map(int,open(q).read().split())
+w=open('/output/'+q[7:-2]+'out','w')
 for _ in[0]*next(a):
  t=[]
- for x in[next(a)for _ in[0]*next(a)]:i=bisect_left(t,x);t[i:i+1]=[x]
+ for y in[next(a)for _ in[0]*next(a)]:i=bisect_left(t,y);t[i:i+1]=[y]
  print(len(t),file=w)
